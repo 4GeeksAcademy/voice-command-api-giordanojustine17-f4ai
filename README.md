@@ -210,6 +210,21 @@ If the transcription is correct but the action is wrong, the problem is in `/ins
 
 ---
 
+## 🎬 Demonstration
+
+Watch the Voice Command API in action:
+
+[![Voice Command Demo](https://img.shields.io/badge/Watch-Demo%20Video-blue?style=for-the-badge)](./demo/demo.mov)
+
+This video demonstrates:
+- Recording audio input (up to 20 seconds)
+- Transcription displayed in real time
+- Groq LLM routing the command to the correct endpoint
+- Task created/updated/deleted based on voice command
+- Complete end-to-end voice command flow
+
+---
+
 ## 📦 How to submit this project
 
 1. Push your solution to your GitHub repository.
