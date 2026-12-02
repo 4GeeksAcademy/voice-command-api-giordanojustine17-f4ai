@@ -114,26 +114,43 @@ git remote set-url origin https://github.com/YOUR_USERNAME/YOUR_REPOSITORY
 
 ### Backend setup
 
-Create a `.env` file from `.env.example` and fill in your Groq credentials.
+Create a `.env` file from `.env.example` and fill in your Groq credentials:
+
+```bash
+GROQ_API_KEY=your_groq_api_key_here
+GROQ_MODEL=openai/gpt-oss-20b
+```
+
+The default model is `openai/gpt-oss-20b`. If you want to use a different model, set `GROQ_MODEL` in your `.env` file. The model must support JSON output mode.
 
 Install dependencies and run the API:
 
 ```bash
 uv sync
-uv run uvicorn src.main:app --reload
+uv run uvicorn src.app.main:app --reload
 ```
+
+The backend will be available at `http://127.0.0.1:8000`.
 
 ### Frontend setup
 
-Create `frontend/.env` from `frontend/.env.example`.
+Create `frontend/.env` from `frontend/.env.example`:
 
-Run the frontend:
+```bash
+VITE_API_BASE_URL=/api
+```
+
+The frontend is configured with a Vite proxy that forwards `/api` requests to the backend at `http://127.0.0.1:8000`. This configuration is essential for development and production environments.
+
+Install dependencies and run the frontend:
 
 ```bash
 cd frontend
 npm install
 npm run dev
 ```
+
+The frontend will be available at `http://localhost:5173` and will automatically proxy API requests to the backend.
 
 ---
 
