@@ -214,7 +214,7 @@ If the transcription is correct but the action is wrong, the problem is in `/ins
 
 Watch the Voice Command API in action:
 
-[![Voice Command Demo](https://img.shields.io/badge/Watch-Demo%20Video-blue?style=for-the-badge)](./demo/demo.mov)
+[![Voice Command Demo](https://img.shields.io/badge/Watch-Demo%20Video-blue?style=for-the-badge)](./demo/demo.mp4)
 
 This video demonstrates:
 - Recording audio input (up to 20 seconds)
